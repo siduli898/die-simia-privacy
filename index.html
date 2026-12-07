@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — AI Chat Exporter - Die Simia</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --ink: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --accent: #4f46e5;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.65;
+      padding: 36px 16px 64px;
+    }
+    main {
+      max-width: 780px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 36px 40px;
+      box-shadow: 0 10px 30px rgba(15, 23, 42, 0.05);
+    }
+    .badge {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--accent);
+      background: #eef2ff;
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+    h1 { margin: 0 0 6px; font-size: 28px; line-height: 1.25; }
+    .updated { color: var(--muted); font-size: 14px; margin: 0 0 28px; }
+    h2 {
+      margin: 28px 0 10px;
+      font-size: 18px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 6px;
+    }
+    p, li { color: #334155; font-size: 15px; }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 6px; }
+    code {
+      background: #f1f5f9;
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-size: 13.5px;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    @media (max-width: 600px) {
+      main { padding: 24px 20px; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <span class="badge">Chrome Extension Privacy Policy</span>
+    <h1>AI Chat Exporter - Die Simia</h1>
+    <p class="updated">Effective Date: December 7, 2026</p>
+
+    <p>
+      <strong>AI Chat Exporter - Die Simia</strong> ("Die Simia", "we", "our") is committed to protecting your privacy.
+      This Privacy Policy explains what data the extension accesses, how that data is processed, and the controls you have.
+    </p>
+
+    <h2>1. Local-First Processing</h2>
+    <p>
+      All core features—reading your active AI chat page, parsing messages, converting math equations (LaTeX, MathML, OMML),
+      and generating PDF, DOCX, Markdown, HTML, CSV, XML, JSON, TXT, PNG, JPG, and ZIP exports—run
+      <strong>100% locally inside your browser</strong>. We do not collect, log, sell, or transmit your AI conversations
+      to our own servers or any third-party analytics service.
+    </p>
+
+    <h2>2. Data Stored Locally on Your Device</h2>
+    <p>
+      Die Simia uses <code>chrome.storage.local</code> to store only the data required for your workflow on your device:
+    </p>
+    <ul>
+      <li>Your extension preferences (default format, theme, layout, and platform order).</li>
+      <li>Saved Prompt Library items, collections, and local export history.</li>
+      <li>Optional integration settings you choose to enter (such as Obsidian vault name, Logseq graph name, or webhook URLs).</li>
+      <li>Daily free-tier export counter and optional Pro license activation status.</li>
+    </ul>
+
+    <h2>3. User-Triggered Third-Party Integrations</h2>
+    <p>
+      Conversation content leaves your browser <strong>only</strong> when you explicitly trigger a third-party export or sync action:
+    </p>
+    <ul>
+      <li><strong>Notion Sync:</strong> When you choose to sync to Notion, Die Simia reads your active Notion browser session cookie (<code>notion_user_id</code>) or uses the Notion API token you provide to create a page directly in your Notion workspace.</li>
+      <li><strong>Slack &amp; Microsoft Teams:</strong> If you configure a webhook URL and trigger a send, your exported conversation is posted directly from your browser to that webhook endpoint.</li>
+      <li><strong>Gmail, Outlook &amp; Google Docs:</strong> When you click email or Google Docs export, Die Simia copies the formatted content to your clipboard and/or inserts it into the compose window you open.</li>
+      <li><strong>Obsidian &amp; Logseq:</strong> Launches local desktop URI links (<code>obsidian://</code> or <code>logseq://</code>) and copies Markdown to your clipboard.</li>
+    </ul>
+
+    <h2>4. Optional Pro License Verification</h2>
+    <p>
+      If you choose to purchase and activate a Pro license key, Die Simia sends only the license key you enter and product identifier
+      to <code>https://supportkori.com/api/licenses/verify</code> to verify whether the key is valid. No conversation content or browsing history is sent.
+    </p>
+
+    <h2>5. Permissions Explained</h2>
+    <ul>
+      <li><code>storage</code> / <code>unlimitedStorage</code>: Store user settings, Prompt Library items, and temporary large export payloads (such as embedded images) locally.</li>
+      <li><code>tabs</code> / <code>activeTab</code> / <code>scripting</code>: Detect the active supported AI chat tab, extract conversation turns when requested, and open preview/export tabs.</li>
+      <li><code>contextMenus</code> / <code>sidePanel</code>: Provide right-click export shortcuts and the Prompt Library side panel.</li>
+      <li><code>clipboardWrite</code>: Copy rich formatted conversations (RTF, HTML, Markdown, JSON, images) to your clipboard when you click Copy.</li>
+      <li><code>cookies</code> / <code>declarativeNetRequest</code>: Support authenticated inline image loading on supported AI platforms and user-initiated Notion workspace syncing.</li>
+    </ul>
+
+    <h2>6. Data Sharing, Sale &amp; Limited Use</h2>
+    <p>
+      We do not sell, rent, or trade user data to third parties. We do not use user data for advertising, profiling, or creditworthiness.
+      All data handling adheres to the Chrome Web Store User Data Policy, including the Limited Use requirements.
+    </p>
+
+    <h2>7. Data Retention &amp; Deletion</h2>
+    <p>
+      Because your data is stored locally in your browser, you retain full control at all times. You can delete saved items or reset settings
+      from the extension's <strong>Settings</strong> page, or remove all locally stored data immediately by uninstalling the extension.
+    </p>
+
+    <h2>8. Contact Us</h2>
+    <p>
+      If you have any questions about this Privacy Policy or your data, contact us at:
+      <a href="mailto:siduli898@gmail.com">siduli898@gmail.com</a>
+    </p>
+  </main>
+</body>
+</html>
